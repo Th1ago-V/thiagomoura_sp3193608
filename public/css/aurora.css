@@ -139,4 +139,31 @@ details form{margin-top:18px}
 .skip{position:absolute;left:-10000px}
 .skip:focus{left:15px;top:10px;background:var(--panel);color:var(--cyan);border:1px solid var(--cyan);padding:10px;z-index:100}
 
-/* Identidade institucional: logo original do IFSP com fundo branco preservado para contraste */
+/* Logo institucional do IFSP */
+.logo-ifsp {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    background: #fff;
+    padding: 8px;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+/* Ajuste da barra superior */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 85px;
+    padding: 14px 34px;
+    gap: 20px;
+}
+
+.topbar img {
+    max-width: 110px;
+    max-height: 65px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
