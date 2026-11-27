@@ -1,0 +1,23 @@
+﻿# Ficha de entrega — trabalho final LP1
+
+Nome do aluno: Thiago Vinicius Maciel Moura
+
+Prontuário completo: SP3193608
+
+Turma: 213
+
+Data da entrega: 26/11/2026
+
+URL estável de produção:thiagomoura-sp3193608-git-main-ifsp9.vercel.app
+
+URL de login (termina em /login): https://thiagomoura-sp3193608-hfmr0ozi4-ifsp9.vercel.app/login
+
+URL do repositório (se a avaliação do código for solicitada):
+
+Commit/versão avaliada: https://github.com/Th1ago-V/thiagomoura_sp3193608
+
+Conta administrativa exclusiva do professor (e-mail): admin2@gmail.com
+
+Conta de operador para testes (e-mail): operator2@gmail.com
+
+Canal privado utilizado para entregar as senhas:  mensagens do moodle
