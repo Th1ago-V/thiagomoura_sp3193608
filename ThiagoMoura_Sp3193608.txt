@@ -21,3 +21,4 @@ Conta administrativa exclusiva do professor (e-mail): admin2@gmail.com
 Conta de operador para testes (e-mail): operator2@gmail.com
 
 Canal privado utilizado para entregar as senhas:  mensagens do moodle
+NÃO ROUBAR -- senha de acesso: VyNcfA7t9PGw4zS@
